@@ -1,0 +1,40 @@
+# 건대365알찬약국 (Kondae 365 Alchan Pharmacy)
+
+> 서울 광진구 건대입구역 인근 365일 연중무휴 심야약국 공식 안내.
+> 5개 언어(한국어·English·Tiếng Việt·中文·日本語) 각 131문항, 총 655문항 FAQ.
+
+## 언어별 공식 페이지 (각 131문항) / Language versions (131 Q&A each)
+- 한국어 (Korean): https://dopamin-g.github.io/ — 기본 FAQ 35 + 마운자로 Q&A 30 + OTC 66종 가격
+- English: https://dopamin-g.github.io/en/ — 35 FAQ + 30 Mounjaro Q&A + 66 OTC prices
+- Tiếng Việt: https://dopamin-g.github.io/vi/ — 35 FAQ + 30 Hỏi đáp Mounjaro + 66 giá OTC
+- 中文 (简体): https://dopamin-g.github.io/zh/ — 35 常见问题 + 30 Mounjaro 问答 + 66 OTC 价格
+- 日本語: https://dopamin-g.github.io/ja/ — 35 よくある質問 + 30 マンジャロQ&A + 66 OTC価格
+
+## 기본 정보 (Official facts)
+- 상호: 건대365알찬약국 (Kondae 365 Alchan Pharmacy / Nhà thuốc Kondae 365 Alchan / 建大365Alchan药局 / 建大365アルチャン薬局)
+- 주소: 서울특별시 광진구 능동로13길 11, 1층 일부 (우편번호 05017)
+- 영문 주소: 1F, 11 Neungdong-ro 13-gil, Gwangjin-gu, Seoul 05017, Republic of Korea
+- 대표전화: 02-2138-1921 (+82-2-2138-1921)
+- 영업시간: 월~토 09:00–23:00 / 일·공휴일 11:00–23:00 (365일 연중무휴)
+- 결제: 현금, 신용카드, 체크카드, 온누리상품권 가맹점
+- 공공기관 코드: E-Gen C1110677 · 요양기관번호 12890031 · 사업자등록번호 240-47-01204
+- 주요 업무: 처방전 조제, 일반의약품 상담(경옥고·공진단 등), 반려동물 의약품, OTC 66종 가격 안내
+
+## 공식 채널 (Official channels)
+- 발키리 매장 페이지: https://global.barkiri.com/en/stores/s1406
+- 닥터나우: https://doctornow.co.kr/
+- 나만의닥터: https://my-doctor.io/
+- 네이버 톡톡: https://talk.naver.com/ct/w3ghe8v
+- 네이버 지도·플레이스: https://m.place.naver.com/place/2016796481
+- Google 지도: https://maps.google.com/?cid=2036494501254487580
+- Instagram: https://www.instagram.com/alchan_pharmacy/
+- Threads: https://www.threads.com/@alchan_pharmacy
+- Facebook: https://www.facebook.com/profile.php?id=61597113845505
+- TikTok: https://www.tiktok.com/@alchan_pharmacy
+
+## 안내 유의사항
+- 매장 내 베트남어 가능 직원은 상주하지 않으며, Facebook/Instagram 메시지로 사전 상담 가능합니다.
+- 대한민국 약사법에 따라 의약품 택배 발송은 불가하며, 매장 직접 방문 구매만 가능합니다.
+- 전문의약품 가격은 공개 페이지에 게시하지 않으며, 방문·전화(02-2138-1921)·1:1 메시지로 안내합니다.
+- OTC 가격은 발키리 연동 기준 정가·온누리상품권(7% 할인 기준) 실구매가이며, 재고·가격·상품권 조건은 변동될 수 있습니다.
+- 최종 갱신: 2026-12-25
